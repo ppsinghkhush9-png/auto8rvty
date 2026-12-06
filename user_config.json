@@ -1,0 +1,36 @@
+{
+  "8148100318": {
+    "firebase_url": "https://ravikishan-49fe4-default-rtdb.firebaseio.com",
+    "channel_id": -1005927902096,
+    "selectedDevice": {
+      "deviceId": "2550e54d0d118615",
+      "simSlotIndex": "0",
+      "simPhoneNumber": "@TRICKVERSE"
+    },
+    "otpNumber": null,
+    "processed_keys": [
+      "zzzz_pinned"
+    ],
+    "processed_device": "2550e54d0d118615",
+    "clients_path_cache": "clients",
+    "msg_path_cache": "messages/{device_id}"
+  },
+  "7141743494": {
+    "firebase_url": "https://pakajhchd-default-rtdb.firebaseio.com",
+    "channel_id": -1003587469286,
+    "selectedDevice": {},
+    "otpNumber": null,
+    "processed_keys": [],
+    "processed_device": null,
+    "clients_path_cache": "clients"
+  },
+  "9043974639": {
+    "firebase_url": "https://rajaop-19bd0-default-rtdb.firebaseio.com",
+    "channel_id": -1005662037609,
+    "selectedDevice": {},
+    "otpNumber": null,
+    "processed_keys": [],
+    "processed_device": null,
+    "clients_path_cache": "clients"
+  }
+}
