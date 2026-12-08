@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 # BOT TOKENS
 # ============================
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9240172656:AAFK8RXopqNw6CyBcWVXuf_zQSAeMdhE9o4")
-OWNER_BOT_TOKEN = os.getenv("OWNER_BOT_TOKEN", "9289598879:AAEm--gv8Pl_oVXeLnisois74izpX9VkZSw")
+OWNER_BOT_TOKEN = os.getenv("OWNER_BOT_TOKEN", "9289598879:AAFhyecc0PiMrpcl1SbnEBn9sUPb6U2axmw")
 OWNER_CHAT_ID = int(os.getenv("OWNER_CHAT_ID", "9043974639"))
 
 BOT_NAME = "ANY AUTO BOT V7"
